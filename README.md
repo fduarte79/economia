@@ -18,10 +18,10 @@ Meus estudos com economia
 
 **getbcdata**\
 [Baixando Dados do Banco Central com R: Uma Aplicação Utilizando Dólar e Salário Mínimo](https://marcusnunes.me/posts/baixando-dados-do-banco-central-com-r-uma-aplicacao-utilizando-dolar-e-salario-minimo/)
+[Baixando Dados do Banco Central com R: Uma Aplicação Utilizando Dólar e Salário Mínimo](https://marcusnunes.me/posts/baixando-dados-do-banco-central-com-r-uma-aplicacao-utilizando-dolar-e-salario-minimo/)
 
 [Como importar dados do Banco Central, IPEADATA e SIDRA no R](https://analisemacro.com.br/data-science/como-importar-dados-do-banco-central-ipeadata-e-sidra-no-r/)\
-[Coletando Dados Financeiros e Econômicos no R](https://rpubs.com/hudsonchavs/coletardadosR)\
-[Baixando Dados do Banco Central com R: Uma Aplicação Utilizando Dólar e Salário Mínimo](https://marcusnunes.me/posts/baixando-dados-do-banco-central-com-r-uma-aplicacao-utilizando-dolar-e-salario-minimo/)
+[Coletando Dados Financeiros e Econômicos no R](https://rpubs.com/hudsonchavs/coletardadosR)
 
 
 
