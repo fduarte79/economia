@@ -3,7 +3,7 @@ Meus estudos com economia
 
 [Dados Abertos do Banco Central do Brasil](https://dadosabertos.bcb.gov.br/)
 
-[rbcb](https://github.com/wilsonfreitas/rbcb)
+[rbcb](https://github.com/wilsonfreitas/rbcb)\
 [bacenR](https://cran.r-project.org/web/packages/bacenR/vignettes/bacenR.html)\
 [GetBCBData](https://github.com/msperlin/GetBCBData)
 
