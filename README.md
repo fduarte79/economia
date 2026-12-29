@@ -5,7 +5,9 @@ Meus estudos com economia
 
 [rbcb](https://github.com/wilsonfreitas/rbcb)\
 [bacenR](https://cran.r-project.org/web/packages/bacenR/vignettes/bacenR.html)\
-[GetBCBData](https://github.com/msperlin/GetBCBData)
+[GetBCBData](https://github.com/msperlin/GetBCBData)\
+[sidrar]()\
+[ipeadatar]()
 
 **RBCB**\
 [RBCB: Baixar séries do Banco Central do Brasil (BCB) no RStudio com pacote rbcb](https://rpubs.com/amrofi/rbcb_selic)\
@@ -14,8 +16,10 @@ Meus estudos com economia
 **bacenR**\
 [bacenR: Baixe dados do Banco Central com o R - IFdata, Balanços, Normas, Endereços, MUITO RÁPIDO](https://www.youtube.com/watch?v=ZkO005LtLXk)\
 
+**getbcdata**\
+[Baixando Dados do Banco Central com R: Uma Aplicação Utilizando Dólar e Salário Mínimo](https://marcusnunes.me/posts/baixando-dados-do-banco-central-com-r-uma-aplicacao-utilizando-dolar-e-salario-minimo/)
+
 [Como importar dados do Banco Central, IPEADATA e SIDRA no R](https://analisemacro.com.br/data-science/como-importar-dados-do-banco-central-ipeadata-e-sidra-no-r/)\
-[Baixando Dados do Banco Central com R: Uma Aplicação Utilizando Dólar e Salário Mínimo](https://marcusnunes.me/posts/baixando-dados-do-banco-central-com-r-uma-aplicacao-utilizando-dolar-e-salario-minimo/)\
 [Coletando Dados Financeiros e Econômicos no R](https://rpubs.com/hudsonchavs/coletardadosR)\
 [Baixando Dados do Banco Central com R: Uma Aplicação Utilizando Dólar e Salário Mínimo](https://marcusnunes.me/posts/baixando-dados-do-banco-central-com-r-uma-aplicacao-utilizando-dolar-e-salario-minimo/)
 
