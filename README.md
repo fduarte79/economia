@@ -5,9 +5,9 @@ Meus estudos com economia
 
 [rbcb](https://github.com/wilsonfreitas/rbcb)\
 [bacenR](https://cran.r-project.org/web/packages/bacenR/vignettes/bacenR.html)\
-[GetBCBData](https://github.com/msperlin/GetBCBData)\
-[sidrar]()\
-[ipeadatar]()
+[GetBCBData](https://github.com/msperlin/GetBCBData): lê o SGS do Banco Central\
+[sidrar](https://github.com/rpradosiqueira/sidrar): Sistema IBGE de Recuperação Automática (SIDRA) é o banco de tabelas estatísticas do IBGE para consultar, montar séries históricas e baixar dados agregados de censos e pesquisas do Brasil.\
+[ipeadatar](https://github.com/ipea/ipeadatar): lê dados do IPEADATA
 
 **RBCB**\
 [RBCB: Baixar séries do Banco Central do Brasil (BCB) no RStudio com pacote rbcb](https://rpubs.com/amrofi/rbcb_selic)\
